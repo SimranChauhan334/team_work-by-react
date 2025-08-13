@@ -1,0 +1,80 @@
+
+
+/* createtask.css */
+
+.task-form-container {
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 30px 40px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+.task-form-container h2 {
+  text-align: center;
+  color: #0074D9;
+  margin-bottom: 25px;
+}
+
+.task-form-container form input,
+.task-form-container form select,
+.task-form-container form textarea {
+  width: 100%;
+  padding: 10px 14px;
+  margin-bottom: 18px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  background-color: #fdfdfd;
+  transition: border-color 0.3s;
+}
+
+.task-form-container form input:focus,
+.task-form-container form select:focus,
+.task-form-container form textarea:focus {
+  outline: none;
+  border-color: #0074D9;
+  box-shadow: 0 0 0 3px rgba(0, 116, 217, 0.15);
+}
+
+.task-form-container label {
+  font-size: 0.95rem;
+  color: #333;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.task-form-container .checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+}
+
+.task-form-container button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  border: none;
+  border-radius: 12px;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.task-form-container button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(0, 114, 255, 0.3);
+}
+
+.task-form-container p {
+  text-align: center;
+  color: green;
+  font-weight: bold;
+  margin-bottom: 16px;
+}

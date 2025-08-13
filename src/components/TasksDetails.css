@@ -1,0 +1,47 @@
+
+
+.task-container {
+  max-width: 700px;
+  margin: auto;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+.task-container h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.task-container p {
+  font-size: 16px;
+  margin: 10px 0;
+  color: #555;
+}
+
+.task-container strong {
+  color: #111;
+}
+
+.task-status {
+  color: #007bff;
+  font-weight: bold;
+}
+
+.task-complete {
+  color: #28a745;
+  font-weight: bold;
+}
+
+.task-des {
+  font-style: italic;
+}
+
+.assigned, .name-proj, .Date, .created {
+  padding: 5px 0;
+  border-bottom: 1px solid #ddd;
+}
